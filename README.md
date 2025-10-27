@@ -47,6 +47,37 @@ darija-dataset/
 └── README.md
 ```
 
+## Quick Start
+
+### Option 1: Docker (Recommended)
+
+**Steps:**
+
+1. **Clone the repository:**
+
+   ```bash
+   git clone https://github.com/AbdoIR/Darija-Dataset-Builder.git
+   cd Darija-Dataset-Builder
+   ```
+
+2. **Start the application:**
+
+   ```bash
+   docker-compose up --build
+   ```
+
+3. **Access the app:**
+
+   - Frontend: http://localhost:3000
+   - Backend API: http://localhost:5000
+
+4. **Stop the application:**
+   ```bash
+   docker-compose down
+   ```
+
+### Option 2: Manual Setup
+
 ## Setup Instructions
 
 ### Prerequisites

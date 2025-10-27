@@ -175,7 +175,7 @@ function App() {
         throw new Error("Failed to save recording");
       }
 
-      const data = await response.json();
+      await response.json();
       setMessage("Recording saved successfully!");
       setRecordingLabel("");
       await fetchHistory();
@@ -269,10 +269,7 @@ function App() {
     }
   };
 
-  const currentClip = clips[currentIndex];
   const hasClips = clips.length > 0;
-  const isLastClip = currentIndex === clips.length - 1;
-  const labeledCount = Object.keys(labels).length;
 
   const handleCancel = () => {
     setClips([]);

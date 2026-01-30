@@ -6,7 +6,8 @@ import HistoryView from "./components/HistoryView";
 import LabelingSection from "./components/LabelingSection";
 import PixelBlast from "./components/PixelBlast";
 
-const API_BASE = process.env.API_BASE || "http://localhost:5000";
+// const API_BASE = process.env.API_BASE || "http://localhost:5000";
+const API_BASE = "https://abdoir-darija-dataset.hf.space";
 
 function App() {
   const [youtubeUrl, setYoutubeUrl] = useState("");

@@ -5,6 +5,9 @@ backend/clips/
 # Dataset
 backend/dataset.csv
 
+# HF files
+backend/hf_api
+
 # Node
 frontend/node_modules/
 frontend/.pnp
@@ -20,3 +23,5 @@ frontend/.env.local
 frontend/.env.development.local
 frontend/.env.test.local
 frontend/.env.production.local
+
+.gitignore
